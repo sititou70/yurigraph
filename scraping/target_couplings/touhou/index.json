@@ -481,6 +481,10 @@
     "tags": [{ "name": "マリかな" }]
   },
   {
+    "characters": [{ "name": "洩矢諏訪子" }, { "name": "霧雨魔理沙" }],
+    "tags": [{ "name": "すわまり" }]
+  },
+  {
     "characters": [{ "name": "永江衣玖" }, { "name": "霧雨魔理沙" }],
     "tags": [{ "name": "イクマリ" }]
   },
@@ -986,6 +990,10 @@
     "tags": [{ "name": "さとチル" }]
   },
   {
+    "characters": [{ "name": "火焔猫燐" }, { "name": "チルノ" }],
+    "tags": [{ "name": "燐チル" }]
+  },
+  {
     "characters": [{ "name": "霊烏路空" }, { "name": "チルノ" }],
     "tags": [{ "name": "空チル" }, { "name": "お⑨" }]
   },
@@ -1040,6 +1048,10 @@
   {
     "characters": [{ "name": "ルーミア" }, { "name": "大妖精" }],
     "tags": [{ "name": "るーだい" }]
+  },
+  {
+    "characters": [{ "name": "ルーミア" }, { "name": "小悪魔(東方Project)" }],
+    "tags": [{ "name": "ルーこあ" }]
   },
   {
     "characters": [{ "name": "ルーミア" }, { "name": "十六夜咲夜" }],
@@ -1765,6 +1777,13 @@
     "tags": [{ "name": "ゆゆフラ" }]
   },
   {
+    "characters": [
+      { "name": "西行寺幽々子" },
+      { "name": "レティ・ホワイトロック" }
+    ],
+    "tags": [{ "name": "ゆゆレティ" }]
+  },
+  {
     "characters": [{ "name": "西行寺幽々子" }, { "name": "橙(東方Project)" }],
     "tags": [{ "name": "ゆゆちぇん" }]
   },
@@ -2026,6 +2045,10 @@
       { "name": "ミスティア・ローレライ" }
     ],
     "tags": [{ "name": "けねみす" }]
+  },
+  {
+    "characters": [{ "name": "上白沢慧音" }, { "name": "因幡てゐ" }],
+    "tags": [{ "name": "けねてゐ" }]
   },
   {
     "characters": [{ "name": "上白沢慧音" }, { "name": "射命丸文" }],
@@ -2438,6 +2461,13 @@
     "tags": [{ "name": "メディ八" }]
   },
   {
+    "characters": [
+      { "name": "メディスン・メランコリー" },
+      { "name": "戎瓔花" }
+    ],
+    "tags": [{ "name": "メディえーか" }]
+  },
+  {
     "characters": [{ "name": "風見幽香" }, { "name": "大妖精" }],
     "tags": [{ "name": "幽大" }]
   },
@@ -2553,6 +2583,10 @@
   {
     "characters": [{ "name": "小野塚小町" }, { "name": "茨木華扇" }],
     "tags": [{ "name": "こまかせ" }]
+  },
+  {
+    "characters": [{ "name": "小野塚小町" }, { "name": "火焔猫燐" }],
+    "tags": [{ "name": "こまりん" }]
   },
   {
     "characters": [
@@ -3005,6 +3039,10 @@
   {
     "characters": [{ "name": "火焔猫燐" }, { "name": "古明地こいし" }],
     "tags": [{ "name": "燐こい" }]
+  },
+  {
+    "characters": [{ "name": "火焔猫燐" }, { "name": "小野塚小町" }],
+    "tags": [{ "name": "りんこま" }]
   },
   {
     "characters": [
@@ -3634,6 +3672,10 @@
     "tags": [{ "name": "九十九姉妹" }, { "name": "やつべん" }]
   },
   {
+    "characters": [{ "name": "九十九八橋" }, { "name": "古明地こいし" }],
+    "tags": [{ "name": "八こい" }]
+  },
+  {
     "characters": [
       { "name": "鬼人正邪" },
       { "name": "四季映姫・ヤマザナドゥ" }
@@ -3647,6 +3689,10 @@
   {
     "characters": [{ "name": "鬼人正邪" }, { "name": "水橋パルスィ" }],
     "tags": [{ "name": "正パル" }]
+  },
+  {
+    "characters": [{ "name": "鬼人正邪" }, { "name": "霊烏路空" }],
+    "tags": [{ "name": "せいくう" }]
   },
   {
     "characters": [{ "name": "鬼人正邪" }, { "name": "寅丸星" }],
@@ -3671,6 +3717,10 @@
   {
     "characters": [{ "name": "鬼人正邪" }, { "name": "稀神サグメ" }],
     "tags": [{ "name": "せいサグ" }]
+  },
+  {
+    "characters": [{ "name": "鬼人正邪" }, { "name": "宮出口瑞霊" }],
+    "tags": [{ "name": "せいみず" }]
   },
   {
     "characters": [{ "name": "少名針妙丸" }, { "name": "比那名居天子" }],

@@ -412,10 +412,6 @@
     "tags": [{ "name": "ほたなぎ" }]
   },
   {
-    "characters": [{ "name": "汐見蛍" }, { "name": "伊沢なつめ" }],
-    "tags": [{ "name": "ほたなつ" }]
-  },
-  {
     "characters": [{ "name": "汐見蛍" }, { "name": "浜崎まほろ" }],
     "tags": [{ "name": "ほたまほ" }]
   },
@@ -428,12 +424,16 @@
     "tags": [{ "name": "なつなぎ" }]
   },
   {
+    "characters": [{ "name": "伊沢なつめ" }, { "name": "汐見蛍" }],
+    "tags": [{ "name": "なつほた" }]
+  },
+  {
     "characters": [{ "name": "浜崎まほろ" }, { "name": "伊沢なつめ" }],
     "tags": [{ "name": "まほなつ" }]
   },
   {
     "characters": [{ "name": "和泉朋花" }, { "name": "浜崎まほろ" }],
-    "tags": [{ "name": "ほうまほ" }]
+    "tags": [{ "name": "まほほう" }]
   },
   {
     "characters": [{ "name": "和泉朋花" }, { "name": "伊沢なつめ" }],
@@ -445,11 +445,31 @@
   },
   {
     "characters": [{ "name": "和泉朋花" }, { "name": "汐見蛍" }],
-    "tags": [{ "name": "ほうほた" }]
+    "tags": [{ "name": "ほうかほた" }]
+  },
+  {
+    "characters": [{ "name": "沢海奏多" }, { "name": "汐見蛍" }],
+    "tags": [{ "name": "かなほた" }]
+  },
+  {
+    "characters": [{ "name": "浜崎まほろ" }, { "name": "沢海奏多" }],
+    "tags": [{ "name": "まほかな" }]
+  },
+  {
+    "characters": [{ "name": "沢海奏多" }, { "name": "琴平凪" }],
+    "tags": [{ "name": "かななぎ" }]
+  },
+  {
+    "characters": [{ "name": "和泉朋花" }, { "name": "沢海奏多" }],
+    "tags": [{ "name": "ほうかな" }]
+  },
+  {
+    "characters": [{ "name": "沢海奏多" }, { "name": "伊沢なつめ" }],
+    "tags": [{ "name": "かななつ" }]
   },
   {
     "characters": [{ "name": "馬橋心玖" }, { "name": "須賀蕾叶" }],
-    "tags": [{ "name": "みくらい" }]
+    "tags": [{ "name": "らいみく" }, { "name": "みくらい" }]
   },
   {
     "characters": [{ "name": "須賀蕾叶" }, { "name": "矢倉蓬咲" }],
